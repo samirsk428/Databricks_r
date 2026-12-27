@@ -1,0 +1,72 @@
+Class
+1.connection-->-(url)
+2.order--commond -->-Select *  from table1
+3.office-->-sqldata adoptor
+4.delivery boy->-datatable
+5.user-->gridview.
+ 
+using System.data.sqlclient;
+using system.data;
+grd_data.Datasource=dt;
+grd_data.DataBind();
+
+#Data Fetch
+
+sqlconncection cn=new sqlconnection("connection string");
+sql command cmd=new sqlcommand("Select * from table",cn);
+sqldatadopter da=new sqldatadapter(cmd);
+Datatable dt=new Datatable();
+da.Fill(dt);
+
+cn.open();
+cmd.executeNonQueary();
+cm.close();
+
+  con.Open();
+            String FN = TextBox1.Text;
+            String SN = TextBox2.Text;
+            String Qary = "INSERT INTO NAMES(FIRSTNAME,SECONDNAME) VALUES('" + FN + "' ,'" + SN + "')";
+            SqlCommand cmd = new SqlCommand(Qary,con);
+            cmd.ExecuteNonQuery();
+            con.Close()
+
+Crud
+ create  Row   
+ select commond
+ update commond       update table set column='' where column
+ Delete commond
+
+
+Dear Pulkit sir,
+              I am writing this mail to inform you about my current learning status.
+              The traineer teachs us about Asp.net and on codebehind using c#.
+               Today, i  have learned how to connect asp.net with the  Data base. i have also  started to learn one of the 
+              application is EDMS.
+               
+               
+
+1REGISTRATION FORM
+2 lOGIN FORM
+3 FORGOT PASSWARD
+4.Home page
+
+
+
+
+     //String connect1 = "Data Source=LAPTOP-UEMU40P5\\SQLEXPRESS;Integrated Security=True";
+            SqlConnection con = new SqlConnection("Data Source=LAPTOP-UEMU40P5\\SQLEXPRESS;Integrated Security=True");
+            SqlCommand cmd = new SqlCommand("select * from NAMES where UserID='" +USID+"' and Password='"+pass+"'",con);
+            SqlDataAdapter daT = new SqlDataAdapter(cmd);
+            DataTable dt=new DataTable();
+            daT.Fill(dt);
+            if(dt.Rows.Count >0)
+            {
+                Response.Redirect("HomePage.aspx");
+
+
+            }
+            else
+            {
+                Response.Write("<Script language='javascript'>aleart('Invalid UserId or Password')</script>");
+                
+            }
